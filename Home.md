@@ -4,7 +4,7 @@ NOTE: Database does not included
 Similar application to track FedEx packages also possible to have.
 
 Common view 1:
-![](https://1click.lv/github/upsparceltracker/view1.jpg)
+![](https://1click.lv/github/upsparceltracker/view3.jpg)
 
 Common view 2:
 ![](https://1click.lv/github/upsparceltracker/view2.jpg)
